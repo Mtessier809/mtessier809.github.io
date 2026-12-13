@@ -3,36 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
-  <meta name="description" content="A short description of my website.">
-  <style>
-    body {
-      max-width: 720px;
-      margin: 3rem auto;
-      padding: 0 1rem;
-      font: 1rem/1.6 system-ui, sans-serif;
-      color: #222;
-    }
-
-    h1 {
-      color: #1769aa;
-    }
-  </style>
+  <meta name="description" content="Mathis Tessier is a software engineer building scalable, robust software, with an interest in machine learning and embedded systems.">
+  <meta name="theme-color" content="#f7f6f0">
+  <title>About — Mathis Tessier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Hello, world!</h1>
-    <p>Welcome to my website.</p>
-  </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell about-shell">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="identity" href="index.html" aria-label="Mathis Tessier home">
+          <span class="identity__mark" aria-hidden="true">MT</span>
+          <span class="identity__name">Mathis Tessier</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a class="nav-link is-current" href="index.html" aria-current="page">About</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link nav-link--resume" href="resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <div class="rule"></div>
+    </header>
 
-  <main>
-    <h2>About this page</h2>
-    <p>Replace this text with your own content.</p>
-    <a href="https://example.com">Visit an example link</a>
-  </main>
+    <main id="main" class="about-main">
+      <section class="about-intro" aria-labelledby="about-title">
+        <div class="about-intro__inner">
+          <div class="intro-copy">
+            <p class="eyebrow">01 / ABOUT</p>
+            <h1 id="about-title" class="hero-title">Mathis<br>Tessier.</h1>
+            <p class="hero-description">I’m a software engineer who builds scalable and robust solutions, passionate about all things related to machine learning and embedded systems.</p>
+            <a class="button-link" href="projects.html">View projects <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="wireframe-print">
+            <img src="assets/about-wireframe.png" width="433" height="435" alt="A lime wireframe torus rendered over a fine drafting grid, labeled as an orthographic form study.">
+          </figure>
+        </div>
+      </section>
 
-  <footer>
-    <p>&copy; 2026 My Website</p>
-  </footer>
+      <section class="about-details" aria-label="About Mathis">
+        <div class="rule"></div>
+        <div class="about-details__inner">
+          <div class="bio-block">
+            <h2 class="eyebrow">A LITTLE ABOUT ME</h2>
+            <p>I enjoy turning messy ideas into simple interfaces. My work sits between design and code, with a soft spot for clear typography and small, useful details.</p>
+          </div>
+          <div class="disciplines-block">
+            <h2 class="eyebrow">WHAT I DO</h2>
+            <ul class="tag-list" aria-label="Disciplines">
+              <li>Interface design</li>
+              <li>Prototyping</li>
+              <li>Front-end</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="rule"></div>
+      <div class="site-footer__inner">
+        <p class="footer-connect">Let’s connect — <a href="https://github.com/mtessier809" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></p>
+        <p class="page-number">01 / 02</p>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
